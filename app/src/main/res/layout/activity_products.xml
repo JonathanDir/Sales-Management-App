@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:background="@color/white_color"
+    android:padding="15dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".products.ProductsActivity">
+
+    <!-- Kolom pencarian produk -->
+    <EditText
+        android:id="@+id/product_search"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint=""
+        android:textColor="@color/dark_grey_color"
+        android:background="@drawable/edit_text_border"
+        android:fontFamily="@font/font_awesome_font"
+        android:padding="10dp"
+        android:textSize="16sp" />
+
+    <!-- Tombol tambah produk (Floating Action Button - AndroidX Material) -->
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/add_product_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentRight="true"
+        android:layout_margin="16dp"
+        android:src="@drawable/ic_add_black_24dp"
+        android:contentDescription="Add Product"
+        app:backgroundTint="@color/dark_grey_color"
+        app:borderWidth="0dp" />
+
+    <!-- Daftar produk -->
+    <ListView
+        android:id="@+id/products_list_view_id"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/product_search"
+        android:focusable="false"
+        android:clickable="false"
+        android:focusableInTouchMode="false"
+        android:divider="@color/dark_grey_color"
+        android:dividerHeight="0.5dp" />
+
+</RelativeLayout>

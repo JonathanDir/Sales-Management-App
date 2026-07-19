@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:background="@color/white_color"
+    android:padding="15dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".purchases.PurchasesActivity">
+
+    <!-- Kolom pencarian -->
+    <EditText
+        android:id="@+id/purchase_search"
+        android:fontFamily="@font/font_awesome_font"
+        android:hint=""
+        android:textColor="@color/dark_grey_color"
+        android:background="@drawable/edit_text_border"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <!-- Tombol tambah pembelian -->
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/add_purchase_button"
+        android:layout_alignParentBottom="true"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentRight="true"
+        android:clickable="true"
+        android:src="@drawable/ic_add_black_24dp"
+        app:backgroundTint="@color/dark_grey_color"
+        app:borderWidth="0dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:contentDescription="@string/add_purchase"/>
+
+    <!-- Daftar pembelian -->
+    <ListView
+        android:id="@+id/purchases_list_view_id"
+        android:focusableInTouchMode="false"
+        android:clickable="false"
+        android:focusable="false"
+        android:layout_below="@+id/purchase_search"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+</RelativeLayout>
